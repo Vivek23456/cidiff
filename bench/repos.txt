@@ -1,0 +1,21 @@
+# Alternates tune / heldout by order. Do not reorder after collecting.
+BurntSushi/ripgrep
+astral-sh/ruff
+tokio-rs/tokio
+pandas-dev/pandas
+vitejs/vite
+prometheus/prometheus
+django/django
+grafana/grafana
+home-assistant/core
+vercel/next.js
+clap-rs/clap
+pytest-dev/pytest
+gohugoio/hugo
+rails/rails
+apache/kafka
+spring-projects/spring-boot
+facebook/react
+pola-rs/polars
+cli/cli
+scikit-learn/scikit-learn

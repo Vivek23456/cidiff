@@ -1,0 +1,17 @@
+[package]
+name = "cidiff"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Did my change break CI? Compares a failed GitHub Actions run with the last good one."
+default-run = "cidiff"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+csv = "1"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
